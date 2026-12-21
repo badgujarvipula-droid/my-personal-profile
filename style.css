@@ -147,3 +147,5 @@ footer .actions{flex-direction:column;gap:22px}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none}}
 @media print{header,.actions,.filters,.link,dialog,.portrait{display:none}.pad,.about{padding:15px 0}.card,.stats>div,.band,.band p,.featured p,strong{color:black}.card,details{break-inside:avoid}.intro{display:block}.copy{padding:15px 0}}
 
+
+[hidden]{display:none!important}
